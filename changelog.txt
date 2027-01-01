@@ -1,4 +1,12 @@
 ---------------------------------------------------------------------------------------------------
+Version: 1.1.0
+Date: 31. 12. 2026
+  Changes:
+    - Updated for Factorio 2.1.
+    - Uranium bacteria recipe now produces either uranium bacteria or spoilage, rather than
+      spoilage every time.
+
+---------------------------------------------------------------------------------------------------
 Version: 1.0.2
 Date: 21. 06. 2025
   Features:
